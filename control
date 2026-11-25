@@ -1,0 +1,8 @@
+Package: me.chclt.smartisan.ios.jb
+Name: Smartisan Replay
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Smartisan Replay lock screen customization.
+Maintainer: Chclt
+Section: Tweaks
+Depends: ${ORION}, firmware (>= ${MINIMUM_IOS}), preferenceloader
