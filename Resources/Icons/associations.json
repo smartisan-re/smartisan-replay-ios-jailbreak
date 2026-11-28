@@ -1,0 +1,6386 @@
+[
+  {
+    "a": {
+      "platform": "android",
+      "id": "air.tv.douyu.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.douyu.xl.hd"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "android.zhibo8"
+    },
+    "b": {
+      "platform": "android",
+      "id": "org.zhiboba.sports"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "app.over.editor"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.overllc.over"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "cn.com.cmbc.newmbank"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.com.cmbc.mbank"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "cn.luoo.indiemusic"
+    },
+    "b": {
+      "platform": "android",
+      "id": "net.luoo.LuooFM"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "cn.tagux.wood_joints"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.tagux.myshare"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "cn.tagux.wood_joints"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.sunmao"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "cn.wps.moffice_eng"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.wps.moffice"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "cn.wps.moffice_eng"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.wps.moffice.eng"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "cn.wps.moffice_eng"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.wps.moffice_i18n"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "cn.xender"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.andouya"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "coconut.island.nk"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.cis.nk"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.DefiantDev.SkiSafari"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yodo1.SkiSafari.yodo1"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.MikaMobile.Battleheart"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.KelliNoda.Battleheart"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.UCMobile.intl"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.UCMobile"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.YouXin.SunnyKittyUS"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.YouXin.sunnykitty.mi"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.YouXin.SunnyKittyUS"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yx.sunnykittiesjp"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.YouXin.SunnyKittyUS"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yx.sunnykittieskr"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.YouXin.SunnyKittyUS"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yx.sunnykittiestw"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.YouXin.sunnykitty.mi"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yx.sunnykitty"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.amazon.kindle"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.amazon.kindlefc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.amazon.mShop.android.shopping"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.amazon.mShop.android"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.amazon.mShop.android.shopping"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.amazon.mShop.android"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.android.dazhihui"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.android.dazhihui.classic"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.anjuke.android.app"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.anjuke.android.haozu"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.autonavi.minimap"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.autonavi.xmgd.navigator"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.baidu.searchbox"
+    },
+    "b": {
+      "platform": "android",
+      "id": "bdmobile.android.app"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.bakumens.GooglePlay.ALittleWar"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.bakumens.ALittleWar"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.bankcomm.Bankcomm"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.bankcomm"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.bf.sgs.hdexp"
+    },
+    "b": {
+      "platform": "android",
+      "id": "bf.sgs.hdexp"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.bf.sgs.hdexp"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.bf.sgs"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.bf.sgs.hdexp"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.bf.sgs.hdexp.uc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.boohee.box"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.boohee.food"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.cankaoxiaoxi.app1"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.cutt.zhiyue.android.app236492"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.carrot.iceworld"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.carrot2"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.cctv.cctv5ultimate"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.cntv.activity"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.cebbank.mobile.cemb"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.cebbank.bankebb"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.cgbchina.xpt"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.rytong.bankgdb"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.com2us.inotia4.normal.freefull.google.global.android.common"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.com2us.inotia4.normal.freefull.google.cn.android.common"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.cyou.cx.mtlbb.cyou"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.cyou.cx.mtlbb.uc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.cyou.cx.mtlbb.cyou"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.cyou.cx.mtlbb.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.danlan.xiaolan"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.soft.blued"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.disney.WMW"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.disney.chukong.WMW"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.duxiaoman.wallet"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.baidu.wallet"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ea.game.pvz2_row"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.popcap.pvz2cthdbk"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.esun.ui"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.esun.ui_wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.evernote"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.evernote.world"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.evernote"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yinxiang"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.expedia.bookings"
+    },
+    "b": {
+      "platform": "android",
+      "id": "masraim.webview.expedia"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.eyesthegame.eyes"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.eyesthegame.hh.eyes"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ezxr.loftercam"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.netease.loftercam.activity"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.fenbi.android.gaozhong"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.fenbi.android.gaokao"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.fenbi.android.kuaiji"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.fenbi.android.cjkj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.flambestudios.picplaypost"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.flambestudios.picplaypost.china"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.fourdesire.plantnanny2"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.fourdesire.plantnanny"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ft.ftchinese"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ft"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.g2us.armedwarriors"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.g2us.armedwarriors.uc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.g2us.armedwarriors"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.g2us.armedwarriors.wandoujia"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.g2us.armedwarriors"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.g2us.armedwarriorsQQ"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.gameloft.android.ANMP.GloftA8CN"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.gameloft.android.ANMP.GloftA8CN.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.gameloft.android.ANMP.GloftA8HM"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.gameloft.android.ANMP.GloftA8CN"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.getsetgames.megarunandroid"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.getsetgames.megarun"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.gf.client"
+    },
+    "b": {
+      "platform": "android",
+      "id": "gf.king.app"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.google.android.apps.magazines"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.google.android.apps.genie.geniewidget"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.greenpoint.android.mc10086.activity"
+    },
+    "b": {
+      "platform": "android",
+      "id": "zz.dela.cmcc.traffic"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.groupon"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.groupon.dev"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.guokr.mobile"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.guokr.android"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.happyelements.AndroidAnimal"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.happyelements.AndroidAnimal.qq"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.happyelements.AndroidAnimal"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.happyelements.AndroidAnimal.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.happyelements.happyfishandroidcn"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.happyelements.happyfishandroidcns"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.happyelements.happyfishandroidcn"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.happyelements.happyfishandroidmi"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.hipu.yidian"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yidian.xiaomi"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.hm.goe"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.hm"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.hujiang.hjclass"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.hjclass.mobile"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.hupu.games"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.hupu.sns"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ideashower.readitlater.pro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.pocket.cn"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ifttt.ifttt"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ifttt.iftttgood"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ilongyuan.deemo.ly"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ilongyuan.deemo.uc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ilongyuan.deemo.ly"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ilongyuan.deemo.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ilongyuan.implosion"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ilongyuan.implosion.uc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ilongyuan.implosion"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ilongyuan.implosion.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.infraware.office.link"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.infraware.polarisoffice4"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.intsig.BCRLite"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.intsig.BizCardReader"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.jb.emoji.gokeyboard"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.jb.gokeyboard"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.jianshu.haruki"
+    },
+    "b": {
+      "platform": "android",
+      "id": "jianshu.io.app"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.king.candycrushsaga"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.king.candycrushsaga"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.kkeji.news.client"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.kkeji.client"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.kkeji.client"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.mydrivers.newsclient"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ledou.cottongame.mrpumpkin.phone.taptap"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ledou.cottongame.mrpumpkin.phone"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.lenovo.anyshare.gps"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.lenovo.anyshare"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.lesschat"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.worktile"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.letarrow.qtimes"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.bet007.mobile.score"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.lightricks.facetune.free"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.lightricks.facetune"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.linekong.t3.lkzsf"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.linekong.t3.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.linekong.t3.lkzsf"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.linekong.t3.mi"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.locojoy.immt_a_chs"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.locojoy.immt.a.chs"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.locojoy.immt_a_chs"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.locojoy.immt_a_chs.uc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.locojoy.immt_a_chs"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.locojoy.immt_a_chs.uc.standard"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.locojoy.immt_a_chs"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.locojoy.punchbox.immt.a.chs.standard.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.locojoy.immt_a_chs"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.locojoy.punchbox.immt.a.chs.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.locojoy.immt_a_chs"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.locojoy.punchbox.immt_a_chs.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.locojoy.mt2r"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.mt2"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.mafengwoo.ekill"
+    },
+    "b": {
+      "platform": "android",
+      "id": "excel.sgs"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.microsoft.office.officehubrow"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.microsoft.office.officehub"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.microsoft.office.outlook"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.outlook.Z7"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.miniclip.plagueinc"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.hanhua.plagueinc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.muji.mainlandappa"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.com.mujipassport.android.app"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.mx.browser"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.mx.browser.tablet"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.myscript.calculator"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.visionobjects.calculator"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.myzaker.ZAKER_Phone"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.myzaker.ZAKER.Phone"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netease.ldxy"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.netease.ldxy.uc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netease.ldxy"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.netease.ldxy.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netease.ldxy"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.ldxy2"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netease.onmyoji"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.netease.onmyoji.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netease.onmyoji"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.yys.zqb"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netflix.NGP.WorldofGooHD"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.twodboy.worldofgoofull"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.nike.plusgps"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.nike.plusgpschina"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.onewaystreet.weread"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.onewaystreet.weread"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.opera.browser"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.oupeng.mini.android"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.oupeng.mini.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.oupeng.browser"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.outfit7.talkingtom"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.outfit7.talkingtompro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.photogrid.collage.videomaker"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.roidapp.photogrid"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.pinger.ppa"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.pinger.pa"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.plateno.botaoota"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.dianxing.heloandroid"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.plexapp.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.plexapp.plex"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.pokercity.lobby"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.pokercity.ddz"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.popcap.pvz2cthdbk"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.popcap.pvz2cthdwdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.popreach.dumbways"
+    },
+    "b": {
+      "platform": "android",
+      "id": "air.au.com.metro.DumbWaysToDie"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.qianxun.yingshi"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.qianxun.kankanlite"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.qianxun.yingshi"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.qianxun.kankanpad"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.qianxun.yingshi"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.qianxun.yingshi2"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.qihoo360.mobilesafe"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.mobilesecurity.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.qihoo360.mobilesafe"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.qihoo.antivirus"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.qiyi.video"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.qiyi.video.market"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.qiyi.video"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.qiyi.video.pad"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.rayark.pluto"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ilongyuan.deemo.ly"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.real.RealPlayerMobile"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.real.RealPlayer"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.rovio.BadPiggies"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.rovio.BadPiggies.tw"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.rovio.BadPiggies"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.rovio.BadPiggies.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.rovio.angrybirds"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.rovio.abclassic22"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.rovio.angrybirds"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.rovio.angrybirds.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.same.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ohsame.android"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.sdu.didi.gsui"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.sdu.didi.gui"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.sevendosoft.everydayaccount"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.sevendosoft.tools.everydayaccount"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.shanbay.news"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.shanbay.reader"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.shanbay.sentence"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.shanbay.words"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.shougongke.crafter"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.wowsai.crafter4Android"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.sina.weibo"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.sina.weibolite"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.sina.weibo"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.weico.international"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.skype.raider"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.skype.rover"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.soundcloud.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.soundcloud.androids"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.splashtop.remote.pad.v2"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.splashtop.remote"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.spotify.music"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.spotify.mobile.android.ui"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.sspai.sspaiandroid"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.sspai.client"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.supercell.boombeach"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.boombeach"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.supercell.clashofclans"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.clashofclans"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.supercell.clashroyale"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.clashroyale"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tadu.read"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tadu.android"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.taobao.idlefish"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.taobao.fleamarket"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.boombeach"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.supercell.boombeach.landing"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.boombeach"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.supercell.boombeach.qihoo"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.boombeach"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.supercell.boombeach.uc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.boombeach"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.supercell.boombeach.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.clashofclans"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.supercell.clashofclans.uc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.clashofclans"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.supercell.clashofclans.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.clashroyale"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.supercell.clashroyale.mi"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.clashroyale"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.supercell.clashroyale.mz"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.clashroyale"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.supercell.clashroyale.qihoo"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.clashroyale"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.supercell.clashroyale.uc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.clashroyale"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.supercell.clashroyale.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.thankcreate.EasyAdventure3"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.thankcreate.EasyAdventure"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.thankcreate.NormalAdventure3"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.thankcreate.NormalAdventure"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.thankcreate.StrangeAdventure3"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.thankcreate.StrangeAdventure"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ticktick.task"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.ticktick.task"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ting.mp3.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ting.mp3.qianqian.android"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tjhry.zhanjing.hry"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.elextech.alert"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.twidere.twiderex"
+    },
+    "b": {
+      "platform": "android",
+      "id": "org.mariotaku.twidere"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.unionpay"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.unionpay.chsp"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.usatoday.android.news"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.usatoday.android"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ustwo.monumentvalley"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.skytouch.monument.hk"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ustwo.monumentvalley"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ustwo.monumentvalleyzz"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.vector.apexcombat.google"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.volvapps.ef3.x.admob"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.vlambeer.RidiculousFishing"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.vlambeer.RidiculousFishing.humble"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.volvapps.ef3.x"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.volvapps.ef3.x.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.wanmei.mini.condor.tiger"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.wanmei.mini.condor.uc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.wanmei.mini.condor.tiger"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.wanmei.mini.condor.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.watsons.mobile"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.suzsoft.watsons.android"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.xx.reader"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.xxsyread"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.yinhan.hunter.yh"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yinhan.hunter.tx"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.yinhan.hunter.yh"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yinhan.hunter.uc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.yinhan.hunter.yh"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yinhan.hunter.wandoujia"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.yinyuetai.newyyt.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yinyuetai.ui"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.yitong.mbank.psbc"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.rytong.bankps"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.yodo1.crossyroad"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yodo1.crossyRoad.WANDOUJIA_01"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.yodo1.ctr2.XIAOMI_01"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yodo1.ctr2.WANDOUJIA.01"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.yodo1.ctr2.XIAOMI_01"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yodo1.ctr2.YODO1_01"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.yumyumyukyuk.clayjamfree"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.zynga.fatpebble.clayjam"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.zplay.popstarjdb.mi"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.zplay.popstarclassic"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.zplayworld.popstar"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.zplay.popstarjdb.mi"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "im.doit.pro.v4"
+    },
+    "b": {
+      "platform": "android",
+      "id": "Doit.im"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "im.doit.pro.v4"
+    },
+    "b": {
+      "platform": "android",
+      "id": "im.doit.pro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "jp.co.hit_point.nekoatsume"
+    },
+    "b": {
+      "platform": "android",
+      "id": "jp.co.hit_point.nekoatsume_hh"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "jp.jacky.meow"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.cat.simulation"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "mobi.byss.weathershotapp"
+    },
+    "b": {
+      "platform": "android",
+      "id": "air.byss.mobi.instaweatherfree"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "mobi.mgeek.TunnyBrowser"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.dolphin.browser.cn"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "mobi.mgeek.TunnyBrowser"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.dolphin.browser.xf"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "net.homesafe"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.trackview.findphone"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "net.homesafe"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.trackview.findphosf"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "net.homesafe"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.trackview.shentan"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "net.mountainsheep.minigore2zombies"
+    },
+    "b": {
+      "platform": "android",
+      "id": "net.mountainsheep.minigore2"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "org.qtproject.qipmsg"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.netfeige"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "pl.idreams.skyforcehd"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.idreams.skyforce.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.metronome"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.netigen.metronome"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.metronome"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.netigen.metronomedemo"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "sh.lilith.dgame.lemon"
+    },
+    "b": {
+      "platform": "android",
+      "id": "sh.lilith.dgame.lemonfat"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "sh.lilith.dgame.lemon"
+    },
+    "b": {
+      "platform": "android",
+      "id": "sh.lilith.dgame.uc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "sh.lilith.dgame.lemon"
+    },
+    "b": {
+      "platform": "android",
+      "id": "sh.lilith.dgame.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "tv.danmaku.bili"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.bilibili.app.blue"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "tv.twitch.android.app"
+    },
+    "b": {
+      "platform": "android",
+      "id": "tv.twitch.android.viewer"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "RAPS.appstore.com.dolphin.browser.iphone"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "RAPS.appstore.com.dolphin.browser.iphone.ios12"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "VSZ96CWDMX"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.zplay.popstarunity"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "cn.mdict.iphone"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "cn.mdict.free"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.DefiantDev.SkiSafari"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.yodo1.skisafari"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.autonavi.amap"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.autonavi.navigation"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.bdatu.diliPhone"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "dili.bdatu.com"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.bilibili.inter"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "tv.danmaku.bilianime"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.cjsc.iNumberE"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.cjsc.iNumberEHD"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.com2us.inotia4.normal.paidfull.apple.global.ios.universal"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.com2us.inotia4.normal.freefull.apple.global.ios.universal"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.evernote.iPhone.Evernote"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.yinxiang.iPhone"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.fenbi.tutor"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.fenbi.tutor-ipad"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.flipboard.flipboard-ipad"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.flipboard.flipboard-ipad-zh"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.fourdesire.plantnanny2"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.fourdesire.PlantNanny"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.gameloft.asphalt8"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.gameloft.asphalt8cn"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.hipsterwhale.crossy"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.yodo1.crossyroad"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.intsig.camcard.lite"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.intsig.camcard.eng"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.jp-brothers.candycamera.ios"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.studiosj.candycamera.ios"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.kiloo.subwaysurfers"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.kiloo.subwaysurf.cn"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.kingsoft.office.g.wpsoffice"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.kingsoft.www.office.wpsoffice"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.lemon.lv"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.lemon.lvpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.midasplayer.apps.candycrushsaga"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.tencent.king.candycrushsaga"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.mobvoi.companion.aw"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.mobvoi.ticwear"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.moji.MojiWeather"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.moji.MojiWeatherHD"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.opera.OperaTouch"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.opera.OperaTouch.tianxia"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.popcap.ios.PvZ2"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.popcap.ios.chs.PVZ2"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.qiyi.iphone"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.qiyi.video.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.rayark.pluto"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.dragonest.pluto.ly"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.shazam.Shazam"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.shazam.encore.shazam"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.sina.weibo"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.sina.weibolite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.sina.weibo"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.weibo.international"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.skype.skype"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.skype.SkypeForiPad"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.splashtop.splashtop2iphone"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.devicevm.smartviewremote"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.subatomicstudios.Fieldrunners"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "fieldrunners.ipad"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.supercell.magic"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.supercell.magic.china"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.supercell.reef"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.supercell.reef.china"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.supercell.scroll"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.supercell.scroll.china"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.taptap.global"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.easyplay.taptap.now"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.tencent.QQMusic"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.tencent.QQMusicHD"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.truecolor.kankan"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.truecolor.kankan.ipad.KankanIpad"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.truecolor.kankan"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.truecolor.kankan.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.uc.iphone.browser.international"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ucweb.iphone.lowversion"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.ustwo.monumentvalley"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ustwo.monumentvalleychina"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.volvapps.ef3.x.global"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.volvapps.ef3.x"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.yx.sunnykittiesus"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.yx.sunnykitties"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.yx.sunnykittiesus"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.yx.sunnykittiesjp"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.yx.sunnykittiesus"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.yx.sunnykittieskr"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.yx.sunnykittiesus"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.yx.sunnykittiestw"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "kr.co.infraware.office.link"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "kr.co.infraware.polarisoffice"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "net.colorfulclouds.app"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "net.colorfulclouds.app.pro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "tv.danmaku.bilianime"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "tv.danmaku.biliblue"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "tv.douyu.live"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "tv.douyu.liveHD"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "tv.fun.iphoneplayerplus"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "tv.fun.ipadplayerplus"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "yogaen"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "yogadaily"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.onepassword.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.agilebits.onepassword"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.1password.1password"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.agilebits.onepassword-ios"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.android.chrome"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.chrome.beta"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.rovio.baba"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.rovio.baba.kunlun.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.gameloft.asphalt8"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.gameloft.asphalt8arcade"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.linecorp.b612.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.campmobile.snowcamera"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.linecorp.b612"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.campmobile.snowcamera"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.balalaika.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.balalaika.tuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.banjo.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.banjo.tuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.bassguitar.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.bass.guitar.tuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "pl.netigen.BestElectronicDrums"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "pl.netigen.TheBestElectronicDrums"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "pl.netigen.hungryfish"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "pl.netigen.BestHungryFish"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "pl.netigen.hungryfish"
+    },
+    "b": {
+      "platform": "android",
+      "id": "air.netigen.besthungryfish"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.changba"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.changba.sd"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.bouzouki.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.bouzouki.tuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.headupgames.bridgeconstructor"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.headupgames.bridgeconstructor-arcade"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.lemon.lvoverseas"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.lemon.lv"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.lemon.lvoverseas"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.lemon.lv"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.cello.tuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.cello.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.pplive.androidphone.sport"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.pptv.tvsports"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.pplive.androidphone"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.pplive.androidxl"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.youku.phone"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.cibn.tv"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.clarinet.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.hundsun.winner.pazq"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.hundsun.stockwinner.pazqhd"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.popcap.pvz2cthdbk"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.popcap.pvz2qq"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.karaoke"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.karaoketv"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "in.playsimple.tripcross"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "in.playsimple.jamarcade"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.zeptolab.ctr2.f2p"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.zeptolab.ctr2"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.zeptolab.ctrexperiments.ads"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.zeptolab.ctrexperiments.google.paid"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.zeptolab.ctrexperimentslite"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.zeptolab.ctrexperiments"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.playcreek.DeathWorm_Free"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.playcreek.DeathWorm"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.playcreek.deathworm-lite"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "death-worm"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.savysoda.documentsFree"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.savysoda.documents"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.savysoda.documentsFree"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.savysoda.documents2Free"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.savysoda.documentsFree"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.savysoda.documents2"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.simpledoublebasstuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.double.bass.tuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.doublebass.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "net.naan.TwitterFon"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "net.naan.TwitterFonPro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "pro.effie.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "co.effie.android"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "pro.effie.iosapp"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "co.effie.ios"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.zhan_dui.evermemo"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.zhan.dui.evermemo"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "org.mozilla.focus"
+    },
+    "b": {
+      "platform": "android",
+      "id": "org.mozilla.klar"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "org.mozilla.ios.Focus"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "org.mozilla.ios.Klar"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.redshiftdev.Fitbit-Health-Sync"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.redshiftdev.Sync-Solver-Health"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.flute.tuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.flute.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "allen.town.focus.twitter"
+    },
+    "b": {
+      "platform": "android",
+      "id": "allen.town.focus.twitter.x"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.epicgames.FortniteGame"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.chairentertainment.Fortnite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.Halfbrick.Fruit"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.halfbrick.fruitninjaapplearcade"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.getmeradio.gmr"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.getmeradio.tv.gmr"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.goodnotesapp.x"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.goodnotesapp.goodnotes"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.robtopx.geometryjump"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.robtopx.geometryjumplite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.robtop.geometryjump"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.robtop.geometryjumplite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.google.gwallet"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.google.Wallet"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.katans.genesis"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.katans.adam"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.guitar.chords.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.anishu.homebudget.full"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.anishu.homebudget.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.anishu.homebudget"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.anishu.homebudgetlite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.firecore.infuse"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.firecore.fuse"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.firecore.infuse"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.firecore.infuse.pro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.pixel.colornotefree"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.pixel.colornotepro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.airvisual"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.airvisual"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.airvisual.airvisual"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "cn.airvisual.airvisual"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.aliasworlds.kingdomchronicles.hd.free.google"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.aliasworlds.kingdomchronicles.hd.full.google"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.ironhidegames.kingdomrush.alliance"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ironhidegames.kingdomrush.alliance.universal.premium"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.ironhidegames.frontiers"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ironhidegames.frontiers.universal.premium"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.ironhidegames.kingdomrush.elves"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ironhidegames.kingdomrush.elves-hd"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.ironhidegames.kingdomrush4"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ironhidegames.vengeance.universal.premium"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.armorgames.kingdomrushiphone"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.armorgames.kingdomrush"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.cateia.ktales2.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.g5e.ktales2.android"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.labolado.labo-christmas-train"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.labolado.labo-christmas-train-cn"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.labolado.labo-christmas-train"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.labolado.labo-christmas-train-full"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.labolado.labo-christmas-train"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.labolado.labo-christmas-train-cn-full"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.laboladoapp.labo_christmas_train"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.laboladoapp.labo_christmas_train.pk"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.labolado.labo-brick-train-6y"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.labolado.labo-brick-train-5y-full-version"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.larksuite.suite"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ss.android.lark"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.larksuite.lark"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.bytedance.ee.lark"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "pl.idreams.pottery"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.idreams.potterylite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "pl.idreams.potteryHD"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "pl.idreams.potteryHDLite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.adobe.lrmobilephone"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.adobe.lrmobile"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.belightsoft.livehome3d"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.belightsoft.livehome3d.pro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.belightsoft.LiveHome3D.IOS"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.belightsoft.LiveHome3DPro.IOS"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "klb.android.lovelive_en"
+    },
+    "b": {
+      "platform": "android",
+      "id": "klb.android.lovelive"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "klb.android.lovelive_en"
+    },
+    "b": {
+      "platform": "android",
+      "id": "klb.android.lovelivecn"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "jp.klab.lovelive-en"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "jp.klab.lovelive"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.mandolin.tuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.mandolin.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.ilegendsoft.MBrowser"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ilegendsoft.MBrowserPro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.pxlartificer.minu2free"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.pxlartificer.minu"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "one.mixin.messenger"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "one.mixin.messenger.desktop"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.gamelion.MonsterShooter"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.gamelion.mstll"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.musictheory"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.netigen.notesreading"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "pl.netigen.MusicTheoryEssentials"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.musonotesreading"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.iwaredesigns.mybowling3d"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "asg.iwaredesigns.bowling3d"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.appgeneration.itunerfree"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.appgeneration.itunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "mobi.digitalminds.itunerfree"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "mobi.digitalminds.itunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.nike.omega"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.nike.omega.cn"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.fluidtouch.noteshelf3"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.fluidtouch.noteshelf2"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.fluidtouch.noteshelf3"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.fluidtouch.noteshelf"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.oboe.tuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.oboe.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "org.cocos2d.fishingjoy3"
+    },
+    "b": {
+      "platform": "android",
+      "id": "org.cocos2d.fishingjoy3.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.parallels.client"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tux.client"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.brother.pdfreaderprofree"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.brother.pdfreaderpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.cmplay.tiles2"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.kooapps.pianotiles2arcade"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.kooapps.pianotiles2gp"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.cmplay.tiles2"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.PixelStudio"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.pixelstudio.pro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.PixelStudio"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.pixelstudio.pro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.plabs.planetofc"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.plabs.planetofc.premium"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "co.polarr.ppe"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "co.polarr.ppeosx.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.marvelapp"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.studioirregular.pop"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.producteev.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.producteev.android.alpha22"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.loveyouchenapps.knockout"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.loveyouchenapps.knockoutpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.liaoyuan.huo.FKCamera"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.liaoyuan.huo.FKCamera.Full"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.cloudmosa.puffinFree"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.cloudmosa.puffin"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.cloudmosa.PuffinFree"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.cloudmosa.puffin"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.mobileqq"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.mobileqqi"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.mobileqq"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.qqlite"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.qqmusic"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.qqmusictv"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.shadowshark.quickfox"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.shadowshark.quickfox.tv"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.quickoffice.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.qo.android.am3"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.quickoffice.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.qo.android.tablet.am"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.taobao.taobao"
+    },
+    "b": {
+      "platform": "android",
+      "id": "rca.rc.tvtaobao"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ea.games.r3_row"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ea.games.r3_na"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.ea.realracing3.bv"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ea.realracing3.inc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "pl.netigen.relaxingmusicnaturesounds"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.relaxingmusicromanticpiano"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "pl.netigen.relaxingmusicnaturesounds"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.relaxingmusiczenmeditation"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "pl.netigen.relaxingmusicnaturesounds"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "pl.netigen.relaxingmusicromanticpiano"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "pl.netigen.relaxingmusicnaturesounds"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "pl.netigen.relaxingmusiczenmeditation"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.remotemouse.remotemouse4free"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.remotemouse.remotemousehd4free"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.remotemouse.remotemouse4free"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.remotemouse.remoteMouse"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.remotemouse.remotemouse4free"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.remotemouse.remotemousehd"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "de.dpeuscher.rtsp-mixer"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "de.dpeuscher.dopeapps.RTSPMixer"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.runtastic.android.heartrate.lite"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.runtastic.android.heartrate.pro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.runtastic.iphone.heartrate.lite"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.runtastic.iphone.heartrate.pro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.saxophone.tuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.saxophone.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.rambax.simpletransferlite"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.rambax.simplytransfer"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "org.speedspot.speedanalytics"
+    },
+    "b": {
+      "platform": "android",
+      "id": "org.speedcheck.internet.speed.test"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.marriott.mrt"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.starwood.spg"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.marriott.iphoneprod"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.starwoodhotels.spg"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.aaronray.splitcamera"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.aaronray.splitpicpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.jonny.spring-lite"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.jonny.spring"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.kathrinbrock.SteamTrainsFree"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.kathrinbrock.SteamTrains3"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.dingogames.tastyplanet1"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.dingogames.tastyplanet1lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.dingogames.tastyplanet1iphone"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.dingogames.tastyplanet1iphonelite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "pl.netigen.TheBestVibrometer"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "pl.netigen.TheBestVibrometerPlus"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ea.games.simsfreeplay_row"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ea.games.simsfreeplay_na"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.zhiliaoapp.musically"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ss.android.ugc.trill"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.zhiliaoapp.musically"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.zhiliaoapp.musically.go"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.zhiliaoapp.musically"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ss.android.ugc.tiktok.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.zhiliaoapp.musically"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ss.iphone.ugc.Ame"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.zhiliaoapp.musically"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ss.iphone.ugc.tiktok.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.zhiliaoapp.musically"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ss.android.ugc.aweme"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.zhiliaoapp.musically"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ss.iphone.ugc.Aweme"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.trombone.tuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.trombone.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.trumpet.tuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.trumpet.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.ukulele.tuner.music"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.ukulele.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.UCMobile.intl"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.uc.browser.en"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.UCMobile"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ucmobile.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.ucweb.iphone.lowversion"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ucweb.iphone.pro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.mattel163.uno"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.mattel163.unoarcade"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.jawbone.upopen"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.jawbone.up"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.aliphcom.upopen"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.aliphcom.armstrong"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "mark.via.gp"
+    },
+    "b": {
+      "platform": "android",
+      "id": "mark.via"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.viola.tuner.music"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.viola.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.simpleviolatuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.perfect.violin.tuner.music"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netigen.violin.tuner.xtunerpro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netigen.xtunerpro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "pl.netigen.simpleviolintuner"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.google.android.wearable.app"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.google.android.wearable.app.cn"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.google.Wear"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.google.SinoWear"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.eico.weico"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.weico.sinaweibo"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.solverlimited.woc2"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.solver.worldofcubes"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "air.com.landsharkgames.zenkoi.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.landsharkgames.zenkoipro.android"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.landsharkgames.zenkoi.ios"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.landsharkgames.zenkoipro.ios"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.landsharkgames.zenkoi.ios"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.landsharkgames.zenkoiproplus.ios"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.yidian.pro"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.yidian.foxconn"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.xinlukou.metroman.cn"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.xinlukou.metroman.sh"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.greenpoint.android.mc10086.activity"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.sh.cm.busihall"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.greenpoint.android.mc10086.activity"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.sh.cm.shydhn"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "zhongxinjiantou.szkingdom.android.newphone"
+    },
+    "b": {
+      "platform": "android",
+      "id": "zhongxinjiantou.szkingdom.android.phone"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "cn.youth.news"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "cn.youth.news.faster"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "tv.danmaku.bili"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.xiaodianshi.tv.yst"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.sohu.sohuvideo"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.sohuott.tv.vod"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.qqlive"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ktcp.video"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.interactipie.interactipie"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.daoran.interactipie"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ss.android.article.news"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ss.android.article.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.ss.iphone.article.News"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ss.iphone.article.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.wework"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.weworkenterprise"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.tencent.ww"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.tencent.weworkenterprise"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.youku.phone"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.youku.pad"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.youku.YouKu"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.youku.hd"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.omgpop.dstpaid"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.omgpop.dstfree"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.omgpop.dmtmobile"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.omgpop.dmtmobilefree"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.smartisan.notes"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.smartisanos.notes"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.pank0.usagishima"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.emay.ttd"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.souget.finddiff"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.souget.finddiff.mi"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.chii.imoney"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.chii.imoney.air"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.kooapps.pianotilesgp"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.umonistudio.tile"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.kooapps.pianotilesgp"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.umonistudio.asia.tile"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.zeptolab.ctr.ads"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.zeptolab.ctr.paid"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.zeptolab.ctr.ads"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.zeptolab.ctr.hd.google.paid"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.zeptolab.cuttheropelite"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.zeptolab.cuttherope"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.zeptolab.cuttheropelite"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.zeptolab.cuttheropehdlite"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.zeptolab.ctr.ads"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yodo1.ctr_original.YODO1_01"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.huasheng.stock"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.huasheng.stock.gg"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "cn.vcinema.cinema"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.vcinema.cinema.pad"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.VYY.VCinema"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.VCinema"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "cn.vcinema.cinema"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.vcinema.client.tv"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.supercell.hayday"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.hayday"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.supercell.soil"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.tencent.hayday"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ss.android.ugc.sicily_cm"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ss.android.ugc.sicily"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.jingyao.easybike"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.hellobike.hitch"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.jingyao.EasyBike"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.hellobike.hitch"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ximalaya.ting.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ximalaya.ting.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.gemd.iting"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ximalaya.tingLite"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.bilibili.trickcal"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.bilibili.trickcalcn"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.bilibili.trickcal"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.epidgames.trickcalrevive"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.bilibili.trickcal"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.bilibili.trickcalcn"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.bilibili.trickcal"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.epidgames.trickcalrevive"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.dianping.v1"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.dianping.t"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.yoloho.dayima"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yoloho.dayimalite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.wawagame.app.ttnl"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.wawagame.app.ttnl.cn"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.hcsystem.calculatorfree"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.hcsystem.calculator"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.vinnov.Living-Weather-HD-iOS"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.vinnov.Living-Weather-HD-free"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.qihoo.loan"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.qibu.qfqb"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.sinyee.babybus.recommendapp.global"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.sinyee.babybus.recommendapp"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.sinyee.babybus.recommendapp.global"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.sinyee.babybus.recommandApp2"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.gewara"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.gewarashow"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.pajk.personaldoctor"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.pajk.pajkuser"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "cn.com.gf.android_store"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.gf.miaoda"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "cn.com.gf.self-account"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.gf.miaoda"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.duxiaoman.finance"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.baidu.finance"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.smile.gifmaker"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.kuaishou.nebula"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.jiangjia.gif"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.kuaishou.nebula"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.apple.shortcuts"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "is.workflow.my.app"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.uu.uunavi"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.uu.uueeye"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.rovio.AngryBirdsSpace"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.rovio.AngryBirdsSpaceFree"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.blizzard.messenger"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.blizzard.bma"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.intsig.camscanner"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.intsig.lic.camscanner"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ss.android.ugc.aweme"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ss.android.ugc.aweme.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.ss.iphone.ugc.Aweme"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ss.iphone.ugc.aweme.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "ctrip.com"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "pro.ctrip.com"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.olimsoft.android.oplayer.pro"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.olimsoft.android.oplayer"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.olimsoft.oplayer"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.olimsoft.oplayer.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.olimsoft.oplayer"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.olimsoft.oplayer.hd"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.olimsoft.oplayer"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.olimsoft.oplayer.hd.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "air.tv.douyu.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.douyu.xl.douyutv"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.YouXin.SunnyPuppiesTW"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.YouXin.SunnyPuppies.mi"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.yipiao"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.suanya.zhixing"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "cn.suanya.zhixingHC"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "cn.suanya.zhixing"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.storm.smart"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.storm.smart.libso.v6a"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "cn.xiaochuankeji.tieba"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "cn.xiaochuankeji.zyspeed"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "de.application-systems.lunatheshadowdustmobile"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.cig.luna.ios"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.meitu.pomelo"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.commsource.pomelo"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.playrix.township"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.playrix.township.chukong"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.playrix.township-ios"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.plrx.township-cn"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.tencent.qqmusic"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.wenyu.bodian"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.tencent.QQMusic"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.wenyu.bodian"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.accuvally.HdxHost"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.huodongxing.HdxHostPro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.gamersky.topspeed.app"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.gamersky"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.didiglobal.passenger"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.sdu.didi.psnger"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.didi.global.passenger"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.xiaojukeji.didi"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "tide.moreless.io"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "io.moreless.tideclassic"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.diandian"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.diandian.android"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.soco.veggies2.wdj"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.soco.veggies2.haixin"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "CreateXEngine.Launcher"
+    },
+    "b": {
+      "platform": "android",
+      "id": "CreateXEngine.Launcher.wandoujia"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.gameloft.Asphalt6"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.gameloft.Asphalt6ipad"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ijinshan.browser_fast"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ijinshan.browser.fast"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ijinshan.browser_fast"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ijinshan.browser"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.skyjos.fileexplorerfree"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "cn.skyjos.owlfiles"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ekindiegames.ElectricTrains"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ekindiegames.ElectricTrainsPro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.ekindiegames.ElectricTrains"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ekindiegames.ElectricTrainsPro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.dragon.read.oversea.gp"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.dragon.read"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.baidu.searchbox"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.baidu.searchbox.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.baidu.BaiduMobile"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.baidu.BaiduMobileInfo"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.baidu.tieba"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.baidu.tieba_mini"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.baidu.tieba_mini"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.baidu.tieba.mini"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.zhihu.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.zhihu.android.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.zhihu.ios"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.zhihu.ios.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.miga.world"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.miga.world.c.oppo"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.miga.world"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.miga.world.ios"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.netease.news"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.netease.newspro"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.netease.mail"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.netease.mobimail"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.zb.sph.zaobaosingapore"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.zb.sph.zaobaochina"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.sph.cnd.zaobao.iphone.row"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.sph.cnd.zaobao.iphone"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.yek.android.kfc.activitys"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.hp.mit.atmobile.kfc"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ishowedu.peiyin"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ishowedu.peiyin.mini"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.ishowtalk.dubbing"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.ishowtalk.dubbinghd"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.riotgames.league.wildrift"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.lolm"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.riotgames.league.wildrift"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.tencent.lolm"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.yy.kiwi"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.yy.kiwihd"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.emoji.keyboard.touchpal"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.cootek.smartinputv5"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.cootek.smartinput"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.cootek.TouchPalIME"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.cootek.smartinput"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.cootek.cootekIMSettings"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.nuance.swype.dtc"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.swype.android.inputmethod"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.myklarnamobile"
+    },
+    "b": {
+      "platform": "android",
+      "id": "de.stocard.stocard"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.klarna.app"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "Stocard"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.mezhevikin.converterneo"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.mezhevikin.converter"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.mezhevikin.converterneo"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.mezhevikin.converter"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.lalamove.huolala.client"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.lalamove.huolala.eclient"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.huolala.user"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.huolala.euser"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.pikpok.smamc.play"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.pikpok.mamcb"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.pikpok.smamc.iosstore"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.turner.supermamc"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.pikpok.smamc.iosstore"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.pikpok.mamc.iosstore"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.getsetgames.megajump"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.yodo1.SD009.megajump"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.kugou.android"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.kugou.android.lite"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.kugou.kugou1002"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.kugou.kgyouth"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.mutangtech.qianji"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.mutangtech.qianji.fltand"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.qiyi.video"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.gitvdemo.video"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.immomo.momo"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.immomo.young"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.wemomo.momoappdemo1"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.wemomo.young"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ubisoft.rayman.fiestarun"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ubisoft.rayman.fiestarun.cn.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.chinasofti.rcs"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.com.fetion"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.Feeyo.VeryZhunLITE"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.Feeyo.VeryZhun"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.blizzard.wowcompanion"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.blizzard.wow"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.blizzard.wowcompanion"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.blizzard.armory"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.t20001.lvji"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.t20000.lvji"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.dotoyou.android.koi"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.dotoyou.android.koi.wdj"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.mcdonalds.gma.cn"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.com.mcdonalds.m4d"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.gamelion.ms"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.gamelion.mstll"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.parallels.client"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.2X.2XClient"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.tencent.mqq"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.tencent.mQQi"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.intsig.camdict.Free"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.intsig.camdict.full"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.punchbox.fishingjoyiphone"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.punchbox.fishingjoy"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.punchbox.fishingjoy2.cn"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.punchbox.fishingjoy2cn.hd"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.gameloft.Asphalt5"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.gameloft.Asphalt5iPad"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "se.codify.labyrinth"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "se.codify.labyrinthlite"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.laboladoapp.labo_christmas_train"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.laboladoapp.labo_christmas_train.wx"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.punchbox.fishingjoy3"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.punchbox.fishingjoy3hd"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.cinepie.android.phone"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ai.hyp.activity"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.enfeel.birzzle"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.enfeel.birzzleHD"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "kana.app.animejp"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.keyfun.otakuanimelite"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "kana.app.animejp"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.anime"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.wlwzsnzy.tt"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.wlwz.aligames"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.firecore.infuse"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.firecore.infuse.pro.6"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.firecore.infuse.pro.6"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.firecore.infuse.pro.5"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.zeptolab.cuttheropelite"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.zeptolab.cuttheropehd1"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.intsig.CamScannerLite"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.intsig.CamScannerPro"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.kaixin001.KaiXinApp"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.kaixin001.kaixinhd"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.supercell.brawlstars"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.tencent.tmgp.supercell.brawlstars"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "com.supercell.laser"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.supercell.laser-cn"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.jiukuaidao.mall"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.jiuxianwang.jiukuaidao"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ksmobile.cb"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ijinshan.browser_fast"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.weathernews.sunnycomb"
+    },
+    "b": {
+      "platform": "android",
+      "id": "wni.WeathernewsTouch.jp"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "wsj.reader_sp"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.cwsj.android"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "cn.com.tiros.android.navidog"
+    },
+    "b": {
+      "platform": "android",
+      "id": "cn.com.tiros.android.navidog4x"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.sinovatech.unicom.ui"
+    },
+    "b": {
+      "platform": "android",
+      "id": "uni.jdxt.app"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.gameloft.android.ANMP.GloftDMHM"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.gameloft.android.ANMP.GloftDMCN"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ea.games.simsfreeplay_na"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ea.games.simsfreeplay.na"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.ea.games.r3_row"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.ea.games.r3.row"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.greenpoint.android.mc10086.activity"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.jsmcc"
+    }
+  },
+  {
+    "a": {
+      "platform": "ios",
+      "id": "cn.10086.app"
+    },
+    "b": {
+      "platform": "ios",
+      "id": "com.jsmcc.ZP7267A6ES"
+    }
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.pingan.paces.ccms"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.pingan.pabank.activity"
+    },
+    "relation": "replaces",
+    "comment": "平安官方说明旧银行客户端整合为新版口袋银行；前者为整合后的主包，用于接替后者。"
+  },
+  {
+    "a": {
+      "platform": "android",
+      "id": "com.pingan.paces.ccms"
+    },
+    "b": {
+      "platform": "android",
+      "id": "com.paic.ibankadnroidsmp"
+    },
+    "relation": "replaces",
+    "comment": "前者为当前口袋银行主包，后者为来源库旧平安橙子包，历史原始测试记录核实其Android精确ID。平安银行官方说明2017年8月将原口袋银行、信用卡与平安橙子整合为全新版口袋银行，因此前者用于承接并替代后者；现行主包已有跨平台对应，旧包不再跨配现行iOS。"
+  }
+]

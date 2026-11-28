@@ -20,6 +20,9 @@ class RootListController: PSListController {
                     if let name = specifier.name {
                         specifier.name = localized(name)
                     }
+                    if let footer = specifier.property(forKey: "footerText") as! String? {
+                        specifier.setProperty(localized(footer), forKey: "footerText")
+                    }
                     if let titles = specifier.titleDictionary as! [AnyHashable: String]? {
                         specifier.titleDictionary = titles.mapValues { localized($0) }
                     }
@@ -35,6 +38,28 @@ class RootListController: PSListController {
             super.specifiers = newValue
         }
     }
+
+    @objc private func openTheme(_ specifier: PSSpecifier) {
+        let url = SnowBoardPreferencesURL()
+        if !FileManager.default.fileExists(atPath: url.path) {
+            UIApplication.shared.open(URL(string: "https://www.sparkdev.me/package/com.spark.snowboard")!)
+            return
+        }
+
+        let bundle = Bundle(url: url)!
+        do {
+            try bundle.loadAndReturnError()
+        } catch {
+            Self.logger.error("Failed to load SnowBoard preferences: \(error.localizedDescription, privacy: .public)")
+            return
+        }
+        let controller = (bundle.principalClass as! PSListController.Type).init()
+        controller.specifier = specifier
+        controller.parent = self
+        controller.root = root
+        push(controller, animate: true)
+    }
+
     override func readPreferenceValue(_ specifier: PSSpecifier!) -> Any! {
         let key = specifier.property(forKey: "key") as! String
         return CFPreferencesCopyAppValue(key as CFString, PreferenceDomain.identifier as CFString) ?? "none" as CFString

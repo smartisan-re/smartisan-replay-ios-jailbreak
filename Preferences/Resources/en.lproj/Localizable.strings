@@ -4,3 +4,6 @@
 "lockscreenStyle.nutR1" = "Nut R1";
 "lockscreenStyle.classic" = "Classic";
 "lockscreenStyle.special" = "Unrevealed Style";
+
+"theme.title" = "Theme";
+"theme.description" = "Smartisan Replay provides icon themes for your device. To use this feature, first install SnowBoard separately.";

@@ -7,13 +7,9 @@ let projectDir = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
 
 @dynamicMemberLookup struct TheosConfiguration {
     private let dict: [String: String]
-    init(at path: String) {
+    init(at path: String) throws {
         let configURL = URL(fileURLWithPath: path, relativeTo: projectDir)
-        guard let infoString = try? String(contentsOf: configURL) else {
-            fatalError("""
-            Could not find Theos SPM config. Have you run `make spm` yet?
-            """)
-        }
+        let infoString = try String(contentsOf: configURL)
         let pairs = infoString.split(separator: "\n").map {
             $0.split(
                 separator: "=", maxSplits: 1,
@@ -22,19 +18,10 @@ let projectDir = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
         }.map { ($0[0], $0[1]) }
         dict = Dictionary(uniqueKeysWithValues: pairs)
     }
-    subscript(key: String) -> String {
-        if let value = dict[key] {
-            return value
-        } else {
-            fatalError("""
-            Could not get value of key '\(key)' from Theos SPM config. \
-            Try running `make spm` again.
-            """)
-        }
-    }
+    subscript(key: String) -> String { dict[key]! }
     subscript(dynamicMember key: String) -> String { self[key] }
 }
-let conf = TheosConfiguration(at: ".theos/spm_config")
+let conf = try TheosConfiguration(at: ".theos/spm_config")
 
 let theosPath = conf.theos
 let sdk = conf.sdk

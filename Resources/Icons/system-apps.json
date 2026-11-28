@@ -1,0 +1,219 @@
+[
+  {
+    "smartisan": "com.smartisanos.clock",
+    "apple": "com.apple.mobiletimer",
+    "name_smartisan": "时钟",
+    "name_apple": "时钟"
+  },
+  {
+    "smartisan": "com.smartisanos.appstore",
+    "apple": "com.apple.AppStore",
+    "name_smartisan": "应用商店",
+    "name_apple": "App Store"
+  },
+  {
+    "smartisan": "com.android.gallery3d",
+    "apple": "com.apple.mobileslideshow",
+    "name_smartisan": "相册",
+    "name_apple": "照片"
+  },
+  {
+    "smartisan": "com.smartisanos.music",
+    "apple": "com.apple.Music",
+    "name_smartisan": "音乐",
+    "name_apple": "音乐"
+  },
+  {
+    "file": "os_icons/com.android.camera2_r1.png",
+    "apple": "com.apple.camera",
+    "name_smartisan": "相机",
+    "name_apple": "相机"
+  },
+  {
+    "smartisan": "com.android.settings",
+    "apple": "com.apple.Preferences",
+    "name_smartisan": "设置",
+    "name_apple": "设置"
+  },
+  {
+    "smartisan": "com.smartisanos.calculator",
+    "apple": "com.apple.calculator",
+    "name_smartisan": "计算器",
+    "name_apple": "计算器"
+  },
+  {
+    "smartisan": "com.smartisanos.gamestore",
+    "apple": "com.apple.gamecenter",
+    "name_smartisan": "游戏中心",
+    "name_apple": "游戏中心"
+  },
+  {
+    "smartisan": "com.smartisanos.recorder",
+    "apple": "com.apple.VoiceMemos",
+    "name_smartisan": "录音机",
+    "name_apple": "语音备忘录"
+  },
+  {
+    "smartisan": "com.android.email",
+    "apple": "com.apple.mobilemail",
+    "name_smartisan": "邮件",
+    "name_apple": "邮件"
+  },
+  {
+    "smartisan": "com.smartisanos.weather",
+    "apple": "com.apple.weather",
+    "name_smartisan": "天气",
+    "name_apple": "天气"
+  },
+  {
+    "smartisan": "com.smartisan.reader",
+    "apple": "com.apple.iBooks",
+    "name_smartisan": "锤子阅读",
+    "name_apple": "图书"
+  },
+  {
+    "smartisan": "com.smartisanos.wallet",
+    "apple": "com.apple.Passbook",
+    "name_smartisan": "卡包",
+    "name_apple": "钱包"
+  },
+  {
+    "smartisan": "com.smartisanos.notes",
+    "apple": "com.apple.mobilenotes",
+    "name_smartisan": "便签",
+    "name_apple": "备忘录"
+  },
+  {
+    "smartisan": "com.smartisanos.filemanager",
+    "apple": "com.apple.DocumentsApp",
+    "name_smartisan": "文件管理器",
+    "name_apple": "文件"
+  },
+  {
+    "file": "os_icons/com.android.contacts_extra.png",
+    "apple": "com.apple.MobileAddressBook",
+    "name_smartisan": "电话",
+    "name_apple": "通讯录"
+  },
+  {
+    "smartisan": "com.android.contacts",
+    "apple": "com.apple.mobilephone",
+    "name_smartisan": "电话",
+    "name_apple": "电话"
+  },
+  {
+    "smartisan": "com.smartisanos.browser",
+    "apple": "com.apple.mobilesafari",
+    "name_smartisan": "浏览器",
+    "name_apple": "Safari浏览器"
+  },
+  {
+    "smartisan": "com.android.mms",
+    "apple": "com.apple.MobileSMS",
+    "name_smartisan": "短信",
+    "name_apple": "信息"
+  },
+  {
+    "smartisan": "com.smartisanos.compass",
+    "apple": "com.apple.compass",
+    "name_smartisan": "指南针",
+    "name_apple": "指南针"
+  },
+  {
+    "smartisan": "com.smartisanos.handbook",
+    "apple": "com.apple.tips",
+    "name_smartisan": "使用手册",
+    "name_apple": "提示"
+  },
+  {
+    "smartisan": "com.android.fmradio",
+    "apple": "com.apple.podcasts",
+    "name_smartisan": "调频收音机",
+    "name_apple": "播客"
+  },
+  {
+    "smartisan": "com.smartisanos.quicksearch",
+    "apple": "com.apple.Magnifier",
+    "name_smartisan": "搜索",
+    "name_apple": "放大镜"
+  },
+  {
+    "smartisan": "com.smartisanos.bug2go",
+    "apple": "com.apple.appleseed.FeedbackAssistant",
+    "name_smartisan": "用户反馈",
+    "name_apple": "反馈"
+  },
+  {
+    "smartisan": "com.smartisanos.videoplayerproject",
+    "apple": "com.apple.videos",
+    "name_smartisan": "视频播放器",
+    "name_apple": "Videos"
+  },
+  {
+    "smartisan": "com.smartisanos.support",
+    "apple": "com.apple.supportapp",
+    "name_smartisan": "锤子服务",
+    "name_apple": "支持"
+  },
+  {
+    "smartisan": "com.smartisan.smartisanstore",
+    "apple": "com.apple.store.Jolly",
+    "name_smartisan": "锤子商城",
+    "name_apple": "Apple Store"
+  },
+  {
+    "file": "os_icons/com.yozo.sts.office.pg.png",
+    "apple": "com.apple.Keynote",
+    "name_smartisan": "坚果Office",
+    "name_apple": "keynote"
+  },
+  {
+    "file": "os_icons/com.yozo.sts.office.ss.png",
+    "apple": "com.apple.Numbers",
+    "name_smartisan": "坚果Office",
+    "name_apple": "Numbers"
+  },
+  {
+    "file": "os_icons/com.yozo.sts.office.wp.png",
+    "apple": "com.apple.Pages",
+    "name_smartisan": "坚果Office",
+    "name_apple": "Pages"
+  },
+  {
+    "smartisan": "com.smartisanos.whiteboard",
+    "apple": "com.apple.freeform",
+    "name_smartisan": "白板",
+    "name_apple": "无边记"
+  },
+  {
+    "smartisan": "com.smartisanos.sidebar",
+    "apple": "com.apple.shortcuts",
+    "name_smartisan": "一步",
+    "name_apple": "快捷指令"
+  },
+  {
+    "file": "os_common_icon/b32ea41e5084839277d6cbc7e8ec7ee8.png",
+    "apple": "com.apple.Maps",
+    "name_apple": "地图"
+  },
+  {
+    "file": "os_common_icon/77f654f608f91de729b37215db1bb32e.png",
+    "apple": "com.apple.Health",
+    "name_apple": "健康"
+  },
+  {
+    "file": "os_common_icon/15a1822c5f979faac8330884d752cfa3.png",
+    "apple": "com.apple.TestFlight",
+    "name_apple": "TestFlight"
+  },
+  {
+    "file": "os_common_icon/95b85f5c2c76c3c3ef37a54c5346573c.png",
+    "apple": "com.apple.stocks",
+    "name_apple": "股市"
+  },
+  {
+    "file": "os_common_icon/4a3939ac86e43e4863e1ccd9fb91a43e.png",
+    "apple": "com.apple.Translate",
+    "name_apple": "翻译"
+  }
+]

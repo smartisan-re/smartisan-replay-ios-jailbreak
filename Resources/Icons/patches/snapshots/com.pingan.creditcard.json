@@ -1,0 +1,128 @@
+{
+  "iosApps": [
+    {
+      "id": "com.pingan.creditcard"
+    }
+  ],
+  "matches": [
+    [
+      {
+        "platform": "android",
+        "id": "com.pingan.paces.ccms"
+      },
+      {
+        "platform": "ios",
+        "id": "com.pingan.creditcard"
+      }
+    ]
+  ],
+  "associations": [
+    {
+      "a": {
+        "platform": "android",
+        "id": "com.pingan.paces.ccms"
+      },
+      "b": {
+        "platform": "android",
+        "id": "com.pingan.pabank.activity"
+      },
+      "relation": "replaces",
+      "comment": "平安官方说明旧银行客户端整合为新版口袋银行；前者为整合后的主包，用于接替后者。"
+    },
+    {
+      "a": {
+        "platform": "android",
+        "id": "com.pingan.paces.ccms"
+      },
+      "b": {
+        "platform": "android",
+        "id": "com.paic.ibankadnroidsmp"
+      },
+      "relation": "replaces",
+      "comment": "前者为当前口袋银行主包，后者为来源库旧平安橙子包，历史原始测试记录核实其Android精确ID。平安银行官方说明2017年8月将原口袋银行、信用卡与平安橙子整合为全新版口袋银行，因此前者用于承接并替代后者；现行主包已有跨平台对应，旧包不再跨配现行iOS。"
+    }
+  ],
+  "androidIcons": {
+    "com.pingan.paces.ccms": {
+      "record": null,
+      "sha256": {}
+    },
+    "com.pingan.pabank.activity": {
+      "record": {
+        "icons": [
+          {
+            "md5": "896a33d4addc7ef579680b82393943ea",
+            "last_update_time": "2015-05-25 17:03:00",
+            "from": "api",
+            "filename": "icons/896a33d4addc7ef579680b82393943ea.png",
+            "duplicated": true
+          },
+          {
+            "md5": "3862a49648a2863043ec332822092f0b",
+            "filename": "icons_t1-1.1.0-2014092818/com_pingan_pabank_activity_icon.png",
+            "from": "rom_t1-1.1.0-2014092818",
+            "last_update_time": "2014-09-28 18:00:00"
+          },
+          {
+            "filename": "icons_0.9.9.3/com_pingan_pabank_activity_icon.png",
+            "md5": "e6d3302de6c6d747f99bb418c9e8d8d1",
+            "last_update_time": "2014-03-12 22:00:00",
+            "from": "rom_0.9.9.3"
+          }
+        ]
+      },
+      "sha256": {
+        "icons/896a33d4addc7ef579680b82393943ea.png": "0dbb8a9586fa8775d2969d806b8cb7a43e7ec7aac453d3c333e5545e81c98462",
+        "icons_t1-1.1.0-2014092818/com_pingan_pabank_activity_icon.png": "8dd30b10106ed2553dd36c1e8ef2032579ce704e4d632d35cfc8df69361ed14e",
+        "icons_0.9.9.3/com_pingan_pabank_activity_icon.png": "143859954189b9ccb57c1bca071cdde70dcf482d5e89542530fa31ca3ab95251"
+      }
+    },
+    "com.paic.ibankadnroidsmp": {
+      "record": {
+        "icons": [
+          {
+            "md5": "16eef4de1309dfcb68bb3f99137d0b04",
+            "last_update_time": "2015-12-16 17:39:35",
+            "from": "api",
+            "filename": "icons/16eef4de1309dfcb68bb3f99137d0b04.png"
+          }
+        ]
+      },
+      "sha256": {
+        "icons/16eef4de1309dfcb68bb3f99137d0b04.png": "0f0f498129ec5824f376c89cdac04b2fe86e37c5d98ede2d4770c0f042b73d29"
+      }
+    }
+  },
+  "baseCandidates": [
+    {
+      "file": "icons/16eef4de1309dfcb68bb3f99137d0b04.png",
+      "origins": [
+        {
+          "source": "com.paic.ibankadnroidsmp",
+          "direct": false,
+          "time": "2015-12-16 17:39:35"
+        }
+      ]
+    },
+    {
+      "file": "icons_t1-1.1.0-2014092818/com_pingan_pabank_activity_icon.png",
+      "origins": [
+        {
+          "source": "com.pingan.pabank.activity",
+          "direct": false,
+          "time": "2014-09-28 18:00:00"
+        }
+      ]
+    },
+    {
+      "file": "icons_0.9.9.3/com_pingan_pabank_activity_icon.png",
+      "origins": [
+        {
+          "source": "com.pingan.pabank.activity",
+          "direct": false,
+          "time": "2014-03-12 22:00:00"
+        }
+      ]
+    }
+  ]
+}

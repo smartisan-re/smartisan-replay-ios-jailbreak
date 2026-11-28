@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "iosId": "com.pingan.creditcard",
+  "snapshot": "snapshots/com.pingan.creditcard.json",
+  "orderedFiles": [
+    "icons_t1-1.1.0-2014092818/com_pingan_pabank_activity_icon.png",
+    "icons_0.9.9.3/com_pingan_pabank_activity_icon.png",
+    "icons/16eef4de1309dfcb68bb3f99137d0b04.png"
+  ],
+  "reason": "旧版平安口袋银行的两张图标排在平安橙子之前。"
+}

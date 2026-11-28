@@ -34,6 +34,20 @@
 			<key>defaults</key>
 			<string>me.chclt.smartisan.ios.jb.preferences</string>
 		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>theme.description</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>label</key>
+			<string>theme.title</string>
+			<key>action</key>
+			<string>openTheme:</string>
+		</dict>
 	</array>
 	<key>title</key>
 	<string>Smartisan Replay</string>

@@ -133,6 +133,7 @@ python3 -m venv .build/fonttools
 .build/fonttools/bin/python scripts/subset-fonts.py
 rm -rf .build/resources/Images
 cp -R Resources/Images .build/resources/
+uv run scripts/build-themes.py
 gmake package "${make_args[@]}"
 cmp .build/orion/Package.resolved "$THEOS/vendor/orion/Package.resolved"
 
@@ -143,6 +144,8 @@ mkdir -p "$package_dir"
     printf 'Package scheme: %s\nFinal package: %s\n' "$package_scheme" "$final_package"
     xcodebuild -version
     xcrun swift --version 2>&1
+    uv --version
+    printf 'Icon assets: %s\n' "$(git -C Vendor/smartisan-icons rev-parse HEAD)"
     printf 'fontTools: %s\n' "$FONTTOOLS_VERSION"
     printf 'iOS SDK: %s\nDeployment target: %s\n' "$IOS_SDK_VERSION" "$IOS_DEPLOYMENT_TARGET"
     sw_vers

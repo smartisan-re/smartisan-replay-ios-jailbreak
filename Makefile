@@ -19,5 +19,9 @@ include $(THEOS_MAKE_PATH)/tweak.mk
 SUBPROJECTS += Preferences
 include $(THEOS_MAKE_PATH)/aggregate.mk
 
+after-stage::
+	mkdir -p "$(THEOS_STAGING_DIR)/Library/Themes"
+	cp -R .build/themes/. "$(THEOS_STAGING_DIR)/Library/Themes/"
+
 before-package::
 	sed -i '' 's/$${MINIMUM_IOS}/$(_THEOS_TARGET_OS_DEPLOYMENT_VERSION)/g' "$(THEOS_STAGING_DIR)/DEBIAN/control"

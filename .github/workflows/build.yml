@@ -19,6 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
+          submodules: recursive
           persist-credentials: false
 
       - name: Read pinned toolchain
@@ -38,7 +39,7 @@ jobs:
           persist-credentials: false
 
       - name: Install build tools
-        run: brew install make ldid python
+        run: brew install make ldid python uv
 
       - name: Cache host build tools
         uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
