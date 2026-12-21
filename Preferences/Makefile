@@ -5,7 +5,7 @@ include $(THEOS)/makefiles/common.mk
 
 BUNDLE_NAME = SmartisanReplayPreferences
 
-SmartisanReplayPreferences_FILES = Sources/RootListController.swift ../Shared/Configuration/PreferenceDomain.swift
+SmartisanReplayPreferences_FILES = $(wildcard Sources/*.swift) ../Shared/Configuration/PreferenceDomain.swift
 SmartisanReplayPreferences_INSTALL_PATH = /Library/PreferenceBundles
 ifeq ($(THEOS_PACKAGE_SCHEME),roothide)
 SmartisanReplayPreferences_LIBRARIES += roothide

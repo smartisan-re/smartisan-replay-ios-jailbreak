@@ -10,32 +10,27 @@ final class NutR1LockscreenView: SlideBarLockscreenView {
     private let allStretchConstraints: [NSLayoutConstraint]
     private let bottomStretchConstraints: [NSLayoutConstraint]
 
-    private struct Resources {
-        let time: UIFont
-        let period: UIFont
-        let date: UIFont
-        let background: [UIImage]
+    private static let fonts = Result {
+        (time: try LockscreenResources.font("SmartisanClock-Light", size: 30 * 1.25),
+         period: try LockscreenResources.font("SmartisanClock-Light", size: 29.299988 * 1.25),
+         date: try LockscreenResources.font("Smartisan_Compact-Bold", size: 9 * 1.25))
+    }
+    private static let darkBackground = Result { try loadBackground(suffix: "") }
+    private static let lightBackground = Result { try loadBackground(suffix: "Light") }
 
-        init() throws {
-            time = try LockscreenResources.font("SmartisanClock-Light", size: 30 * 1.25)
-            period = try LockscreenResources.font("SmartisanClock-Light", size: 29.299988 * 1.25)
-            date = try LockscreenResources.font("Smartisan_Compact-Bold", size: 9 * 1.25)
-            // slidebar_bg_trident.9.png, split once into its six original vertical bands.
-            // Each band preserves 90px on either side; only its horizontal middle stretches.
-            background = try (1...6).map { index in
-                try LockscreenResources.image("NutR1/BarBackground\(index)").resizableImage(
-                    withCapInsets: UIEdgeInsets(top: 0, left: 30, bottom: 0, right: 30), resizingMode: .stretch)
-            }
+    private static func loadBackground(suffix: String) throws -> [UIImage] {
+        // slidebar_bg_trident.9.png, split once into its six original vertical bands.
+        // Each band preserves 90px on either side; only its horizontal middle stretches.
+        try (1...6).map { index in
+            try LockscreenResources.image("NutR1/BarBackground\(suffix)\(index)").resizableImage(
+                withCapInsets: UIEdgeInsets(top: 0, left: 30, bottom: 0, right: 30), resizingMode: .stretch)
         }
     }
-    private static let resources = Result { try Resources() }
 
-    static func make() throws -> NutR1LockscreenView {
-        try NutR1LockscreenView(resources: resources.get())
-    }
-
-    private init(resources: Resources) throws {
-        let bands = resources.background.map { UIImageView(image: $0) }
+    init(appearance: LockscreenAppearance) throws {
+        let fonts = try Self.fonts.get()
+        let background = try (appearance == .dark ? Self.darkBackground : Self.lightBackground).get()
+        let bands = background.map { UIImageView(image: $0) }
         let barBackground = UIStackView(arrangedSubviews: bands)
         barBackground.axis = .vertical
         // Without a bottom safe area, preserve the original Nine-patch stretch ratio: 62:2:61.
@@ -48,7 +43,7 @@ final class NutR1LockscreenView: SlideBarLockscreenView {
             bands[1].heightAnchor.constraint(equalToConstant: 62.0 / 3.0),
             bands[3].heightAnchor.constraint(equalToConstant: 2.0 / 3.0)
         ]
-        try super.init(background: barBackground)
+        try super.init(background: barBackground, appearance: appearance)
         NSLayoutConstraint.activate([
             bands[0].heightAnchor.constraint(equalToConstant: 8.0 / 3.0),
             bands[2].heightAnchor.constraint(equalToConstant: 13.0 / 3.0),
@@ -63,14 +58,18 @@ final class NutR1LockscreenView: SlideBarLockscreenView {
         calendar.alignment = .firstBaseline
         calendar.spacing = 4 * 1.25
 
-        timeLabel.font = resources.time
-        periodLabel.font = resources.period
+        timeLabel.font = fonts.time
+        periodLabel.font = fonts.period
         for label in [timeLabel, periodLabel] {
-            label.textColor = UIColor.white.withAlphaComponent(0.8)
+            label.textColor = appearance == .dark
+                ? UIColor.white.withAlphaComponent(0.8)
+                : UIColor.black.withAlphaComponent(158.0 / 255.0)
         }
         for label in [weekdayLabel, dateLabel] {
-            label.font = resources.date
-            label.textColor = UIColor.white.withAlphaComponent(0.4)
+            label.font = fonts.date
+            label.textColor = appearance == .dark
+                ? UIColor.white.withAlphaComponent(0.4)
+                : UIColor.black.withAlphaComponent(76.0 / 255.0)
         }
 
         clockContainer.addSubview(timeGroup)

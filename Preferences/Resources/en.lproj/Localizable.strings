@@ -7,3 +7,9 @@
 
 "theme.title" = "Theme";
 "theme.description" = "Smartisan Replay provides icon themes for your device. To use this feature, first install SnowBoard separately.";
+
+"lockscreenAppearance.dark" = "Dark";
+"lockscreenAppearance.light" = "Light";
+
+"lockscreenStyle.group" = "Style";
+"lockscreenAppearance.group" = "Appearance";

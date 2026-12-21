@@ -15,11 +15,8 @@ final class SpecialLockscreenView: UIView {
          date: try LockscreenResources.font("Smartisan_Compact-Regular-680", size: 16 * 1.25))
     }
 
-    static func make() throws -> SpecialLockscreenView {
-        SpecialLockscreenView(fonts: try fonts.get())
-    }
-
-    private init(fonts: (time: UIFont, detail: UIFont, date: UIFont)) {
+    init(appearance: LockscreenAppearance) throws {
+        let fonts = try SpecialLockscreenView.fonts.get()
         super.init(frame: .zero)
         isUserInteractionEnabled = false
         isOpaque = false
@@ -31,7 +28,9 @@ final class SpecialLockscreenView: UIView {
         weekdayLabel.font = fonts.detail
         dateLabel.font = fonts.date
         for label in [hourLabel, minuteLabel, periodLabel, weekdayLabel, dateLabel] {
-            label.textColor = UIColor.white.withAlphaComponent(218.0 / 255.0)
+            label.textColor = appearance == .dark
+                ? UIColor.white.withAlphaComponent(218.0 / 255.0)
+                : UIColor.black.withAlphaComponent(102.0 / 255.0)
         }
 
         let timeColumn = UIView()

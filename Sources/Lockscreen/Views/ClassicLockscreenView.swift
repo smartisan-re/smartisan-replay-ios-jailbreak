@@ -8,36 +8,31 @@ final class ClassicLockscreenView: SlideBarLockscreenView {
     private let weekdayLabel = UILabel()
     private let dateLabel = UILabel()
 
-    private struct Resources {
-        let time: UIFont
-        let date: UIFont
-        let background: UIImage
-        let separator: UIImage
-
-        init() throws {
-            time = try LockscreenResources.font("SmartisanClock-Light", size: 32 * 1.25)
-            date = try LockscreenResources.font("Smartisan_Compact-Regular", size: 9 * 1.25)
-            // slidebar_bg.png is not a Nine-patch: preserve its 8px upper edge,
-            // stretching the gradient below it to cover the bottom safe area.
-            background = try LockscreenResources.image("Classic/BarBackground").resizableImage(
-                withCapInsets: UIEdgeInsets(top: 8.0 / 3.0, left: 0, bottom: 0, right: 0), resizingMode: .stretch)
-            separator = try LockscreenResources.image("Classic/Separator")
-        }
+    private static let fonts = Result {
+        (time: try LockscreenResources.font("SmartisanClock-Light", size: 32 * 1.25),
+         date: try LockscreenResources.font("Smartisan_Compact-Regular", size: 9 * 1.25))
     }
-    private static let resources = Result { try Resources() }
+    private static let darkImages = Result { try loadImages(suffix: "") }
+    private static let lightImages = Result { try loadImages(suffix: "Light") }
 
-    static func make() throws -> ClassicLockscreenView {
-        try ClassicLockscreenView(resources: resources.get())
+    private static func loadImages(suffix: String) throws -> (background: UIImage, separator: UIImage) {
+        // slidebar_bg.png is not a Nine-patch: preserve its 8px upper edge,
+        // stretching the gradient below it to cover the bottom safe area.
+        let background = try LockscreenResources.image("Classic/BarBackground\(suffix)").resizableImage(
+            withCapInsets: UIEdgeInsets(top: 8.0 / 3.0, left: 0, bottom: 0, right: 0), resizingMode: .stretch)
+        return (background, try LockscreenResources.image("Classic/Separator\(suffix)"))
     }
 
-    private init(resources: Resources) throws {
-        try super.init(background: UIImageView(image: resources.background))
-        timeLabel.font = resources.time
+    init(appearance: LockscreenAppearance) throws {
+        let fonts = try Self.fonts.get()
+        let images = try (appearance == .dark ? Self.darkImages : Self.lightImages).get()
+        try super.init(background: UIImageView(image: images.background), appearance: appearance)
+        timeLabel.font = fonts.time
         for label in [periodLabel, weekdayLabel, dateLabel] {
-            label.font = resources.date
+            label.font = fonts.date
         }
         for label in [timeLabel, periodLabel, weekdayLabel, dateLabel] {
-            label.textColor = UIColor.white.withAlphaComponent(158.0 / 255.0)
+            label.textColor = (appearance == .dark ? UIColor.white : UIColor.black).withAlphaComponent(158.0 / 255.0)
         }
 
         let timeGroup = UIView()
@@ -46,7 +41,7 @@ final class ClassicLockscreenView: SlideBarLockscreenView {
         calendar.axis = .horizontal
         calendar.alignment = .firstBaseline
         calendar.spacing = 19.0 / 3.0 * 1.25
-        let separator = UIImageView(image: resources.separator)
+        let separator = UIImageView(image: images.separator)
         clockContainer.addSubview(timeGroup)
         timeGroup.addSubview(timeLabel)
         timeGroup.addSubview(dateColumn)

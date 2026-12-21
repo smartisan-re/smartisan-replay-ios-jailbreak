@@ -6,33 +6,11 @@
 	<array>
 		<dict>
 			<key>cell</key>
-			<string>PSLinkListCell</string>
+			<string>PSLinkCell</string>
 			<key>detail</key>
-			<string>PSListItemsController</string>
-			<key>key</key>
-			<string>lockscreenStyle</string>
+			<string>LockscreenListController</string>
 			<key>label</key>
 			<string>lockscreenStyle.title</string>
-			<key>validTitles</key>
-			<array>
-				<string>lockscreenStyle.none</string>
-				<string>lockscreenStyle.nutR2</string>
-				<string>lockscreenStyle.nutR1</string>
-				<string>lockscreenStyle.classic</string>
-				<string>lockscreenStyle.special</string>
-			</array>
-			<key>validValues</key>
-			<array>
-				<string>none</string>
-				<string>nutR2</string>
-				<string>nutR1</string>
-				<string>classic</string>
-				<string>special</string>
-			</array>
-			<key>default</key>
-			<string>none</string>
-			<key>defaults</key>
-			<string>me.chclt.smartisan.ios.jb.preferences</string>
 		</dict>
 		<dict>
 			<key>cell</key>

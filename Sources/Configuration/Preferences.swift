@@ -21,6 +21,12 @@ enum LockscreenStyle: String {
     }
 }
 
+enum LockscreenAppearance: String {
+    case dark
+    case light
+}
+
+private(set) var lockscreenAppearance: LockscreenAppearance = .dark
 private(set) var lockscreenStyle: LockscreenStyle?
 private let preferencesLogger = Logger(subsystem: PreferenceDomain.identifier, category: "Preferences")
 
@@ -34,6 +40,11 @@ func reloadPreferences() -> Bool {
         lockscreenStyle = LockscreenStyle(rawValue: value as! String)!
     } else {
         lockscreenStyle = nil
+    }
+    if let value = CFPreferencesCopyAppValue("lockscreenAppearance" as CFString, domain) {
+        lockscreenAppearance = LockscreenAppearance(rawValue: value as! String)!
+    } else {
+        lockscreenAppearance = .dark
     }
     return true
 }

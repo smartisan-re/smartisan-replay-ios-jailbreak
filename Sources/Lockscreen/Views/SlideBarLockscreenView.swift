@@ -7,13 +7,12 @@ class SlideBarLockscreenView: UIView {
     let clockContainer = UIView()
 
     // KeyguardSmartisan 7.2.0.3: slidebar_bg_shadow.png / status_bar_blur.png (xxhdpi).
-    private static let images = Result {
-        (shadow: try LockscreenResources.image("SlideBar/BarShadow"),
-         topOverlay: try LockscreenResources.image("SlideBar/TopOverlay"))
-    }
+    private static let shadowImage = Result { try LockscreenResources.image("SlideBar/BarShadow") }
+    private static let darkOverlay = Result { try LockscreenResources.image("SlideBar/TopOverlay") }
+    private static let lightOverlay = Result { try LockscreenResources.image("SlideBar/TopOverlayLight") }
 
-    init(background: UIView) throws {
-        let images = try SlideBarLockscreenView.images.get()
+    init(background: UIView, appearance: LockscreenAppearance) throws {
+        let overlay = try (appearance == .dark ? Self.darkOverlay : Self.lightOverlay).get()
         super.init(frame: .zero)
         isUserInteractionEnabled = false
         isOpaque = false
@@ -21,11 +20,11 @@ class SlideBarLockscreenView: UIView {
         clipsToBounds = true
 
         // System blur approximates the original filter; wallpaper geometry stays untouched.
-        let topBlur = UIVisualEffectView(effect: UIBlurEffect(style: .dark))
-        let topOverlay = UIImageView(image: images.topOverlay)
+        let topBlur = UIVisualEffectView(effect: UIBlurEffect(style: appearance == .dark ? .dark : .light))
+        let topOverlay = UIImageView(image: overlay)
         topBlur.contentView.addSubview(topOverlay)
-        let shadow = UIImageView(image: images.shadow)
-        let barBlur = UIVisualEffectView(effect: UIBlurEffect(style: .dark))
+        let shadow = UIImageView(image: try Self.shadowImage.get())
+        let barBlur = UIVisualEffectView(effect: UIBlurEffect(style: appearance == .dark ? .dark : .light))
         addSubview(topBlur)
         addSubview(shadow)
         addSubview(bar)

@@ -33,7 +33,7 @@ private func updateSystemTimeView(_ view: UIView) {
 
 private func updateLockscreen(_ host: UIViewController) {
     let controller = host.children.first { $0 is LockscreenViewController } as? LockscreenViewController
-    if controller?.style == lockscreenStyle { return }
+    if controller?.style == lockscreenStyle && controller?.appearance == lockscreenAppearance { return }
     if let controller = controller {
         controller.willMove(toParent: nil)
         controller.view.removeFromSuperview()
@@ -41,7 +41,7 @@ private func updateLockscreen(_ host: UIViewController) {
     }
     guard let style = lockscreenStyle else { return }
     do {
-        let controller = try LockscreenViewController(style: style)
+        let controller = try LockscreenViewController(style: style, appearance: lockscreenAppearance)
         host.addChild(controller)
         controller.view.translatesAutoresizingMaskIntoConstraints = false
         host.view.addSubview(controller.view)
@@ -53,7 +53,7 @@ private func updateLockscreen(_ host: UIViewController) {
         ])
         controller.didMove(toParent: host)
     } catch {
-        lockscreenLogger.error("Failed to load lockscreen resources: \(error.localizedDescription, privacy: .public)")
+        lockscreenLogger.error("Failed to update lockscreen: \(String(describing: error), privacy: .public)")
     }
 }
 

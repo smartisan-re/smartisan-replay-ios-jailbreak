@@ -3,6 +3,7 @@ import SmartisanReplayC
 
 final class LockscreenViewController: UIViewController {
     let style: LockscreenStyle
+    let appearance: LockscreenAppearance
     private enum Content {
         case special(SpecialLockscreenView, LockscreenTimeFormatter)
         case nutR2(NutR2LockscreenView, LockscreenTimeFormatter)
@@ -14,17 +15,18 @@ final class LockscreenViewController: UIViewController {
     private var isVisible = false
     private var screenIsOn = SmartisanReplayScreenIsOn()
 
-    init(style: LockscreenStyle) throws {
+    init(style: LockscreenStyle, appearance: LockscreenAppearance) throws {
         self.style = style
+        self.appearance = appearance
         switch style {
         case .nutR2:
-            content = .nutR2(try NutR2LockscreenView.make(), LockscreenTimeFormatter(padsHour: true, localizesPeriod: true))
+            content = .nutR2(try NutR2LockscreenView(appearance: appearance), LockscreenTimeFormatter(padsHour: true, localizesPeriod: true))
         case .nutR1:
-            content = .nutR1(try NutR1LockscreenView.make(), LockscreenTimeFormatter(padsHour: false, localizesPeriod: false))
+            content = .nutR1(try NutR1LockscreenView(appearance: appearance), LockscreenTimeFormatter(padsHour: false, localizesPeriod: false))
         case .classic:
-            content = .classic(try ClassicLockscreenView.make(), LockscreenTimeFormatter(padsHour: false, localizesPeriod: true))
+            content = .classic(try ClassicLockscreenView(appearance: appearance), LockscreenTimeFormatter(padsHour: false, localizesPeriod: true))
         case .special:
-            content = .special(try SpecialLockscreenView.make(), LockscreenTimeFormatter(padsHour: true, localizesPeriod: true))
+            content = .special(try SpecialLockscreenView(appearance: appearance), LockscreenTimeFormatter(padsHour: true, localizesPeriod: true))
         }
         super.init(nibName: nil, bundle: nil)
     }

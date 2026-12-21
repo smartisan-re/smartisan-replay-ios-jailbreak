@@ -14,11 +14,8 @@ final class NutR2LockscreenView: UIView {
          date: try LockscreenResources.font("Smartisan_Compact-Bold", size: 9 * 1.25))
     }
 
-    static func make() throws -> NutR2LockscreenView {
-        NutR2LockscreenView(fonts: try fonts.get())
-    }
-
-    private init(fonts: (time: UIFont, date: UIFont)) {
+    init(appearance: LockscreenAppearance) throws {
+        let fonts = try NutR2LockscreenView.fonts.get()
         super.init(frame: .zero)
         isUserInteractionEnabled = false
         isOpaque = false
@@ -29,7 +26,9 @@ final class NutR2LockscreenView: UIView {
             label.font = fonts.date
         }
         for label in [timeLabel, periodLabel, weekdayLabel, dateLabel] {
-            label.textColor = UIColor.white.withAlphaComponent(230.0 / 255.0)
+            label.textColor = appearance == .dark
+                ? UIColor.white.withAlphaComponent(230.0 / 255.0)
+                : UIColor(white: 69.0 / 255.0, alpha: 1)
             label.textAlignment = .center
         }
 

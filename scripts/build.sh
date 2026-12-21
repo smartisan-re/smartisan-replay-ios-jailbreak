@@ -114,7 +114,7 @@ printf 'Build environment ready: Xcode %s, SDK %s, Theos %s\n' \
     "$XCODE_VERSION" "$IOS_SDK_VERSION" "$THEOS_COMMIT"
 
 for plist in SmartisanReplay.plist Preferences/Resources/Info.plist \
-    Preferences/Resources/Root.plist scripts/layout/Library/PreferenceLoader/Preferences/SmartisanReplay.plist; do
+    Preferences/Resources/Root.plist Preferences/Resources/Lockscreen.plist scripts/layout/Library/PreferenceLoader/Preferences/SmartisanReplay.plist; do
     plutil -lint "$plist"
 done
 
