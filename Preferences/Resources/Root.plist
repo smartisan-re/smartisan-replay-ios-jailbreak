@@ -26,6 +26,32 @@
 			<key>action</key>
 			<string>openTheme:</string>
 		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>about.description</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>label</key>
+			<string>openSource.title</string>
+			<key>action</key>
+			<string>openLink:</string>
+			<key>url</key>
+			<string>https://github.com/smartisan-re/smartisan-replay-ios-jailbreak</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>label</key>
+			<string>about.title</string>
+			<key>action</key>
+			<string>openLink:</string>
+			<key>url</key>
+			<string>https://github.com/smartisan-re/smartisan-replay</string>
+		</dict>
 	</array>
 	<key>title</key>
 	<string>Smartisan Replay</string>

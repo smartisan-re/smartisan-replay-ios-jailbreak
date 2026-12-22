@@ -13,3 +13,7 @@
 
 "lockscreenStyle.group" = "样式";
 "lockscreenAppearance.group" = "配色";
+
+"openSource.title" = "开放源代码";
+"about.title" = "关于Smartisan Replay";
+"about.description" = "Smartisan Replay包含了一系列锤子科技的归档和复刻计划，点击了解详情";

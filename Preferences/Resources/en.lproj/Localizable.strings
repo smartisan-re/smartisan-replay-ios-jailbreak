@@ -6,10 +6,14 @@
 "lockscreenStyle.special" = "Unrevealed Style";
 
 "theme.title" = "Theme";
-"theme.description" = "Smartisan Replay provides icon themes for your device. To use this feature, first install SnowBoard separately.";
+"theme.description" = "Smartisan Replay includes an icon theme for your device. To use it, install SnowBoard separately.";
 
 "lockscreenAppearance.dark" = "Dark";
 "lockscreenAppearance.light" = "Light";
 
 "lockscreenStyle.group" = "Style";
 "lockscreenAppearance.group" = "Appearance";
+
+"openSource.title" = "Open Source";
+"about.title" = "About Smartisan Replay";
+"about.description" = "Smartisan Replay brings together projects that archive and recreate Smartisan’s work. Tap to learn more.";

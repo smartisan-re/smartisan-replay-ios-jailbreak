@@ -23,4 +23,8 @@ class RootListController: PreferencesListController {
         push(controller, animate: true)
     }
 
+    @objc private func openLink(_ specifier: PSSpecifier) {
+        let url = URL(string: specifier.property(forKey: "url") as! String)!
+        UIApplication.shared.open(url)
+    }
 }

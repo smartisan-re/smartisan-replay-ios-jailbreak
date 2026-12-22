@@ -2,30 +2,32 @@
 
 English | [简体中文](../README.md)
 
-Smartisan Replay brings Smartisan icons and Lock Screen styles to jailbroken iOS devices. To use the icon theme, install [SnowBoard](https://www.sparkdev.me/package/com.spark.snowboard) separately.
+Smartisan Replay brings Smartisan icons and Lock Screen styles to jailbroken iOS devices. The icon theme requires [SnowBoard](https://www.sparkdev.me/package/com.spark.snowboard), which must be installed separately.
 
-![Smartisan Replay](./assets/smartisan-replay-for-jailbreak-en.webp)
+![Smartisan Replay icon theme and Lock Screen styles for jailbroken iOS](./assets/smartisan-replay-for-jailbreak-en.webp)
 
 ## Icon Theme
 
-- Original Smartisan icons are available for over 1,300 iOS apps, with more than 1,000 additional icons available for manual selection.
-- More than 300 apps have alternative icons. To switch icons in SnowBoard, enter edit mode on the Home Screen and double-tap the app icon.
-- The Calendar icon updates daily. The Clock icon uses the original static design from Smartisan OS.
+- The theme automatically applies original Smartisan icons to over 1,300 iOS apps. You can also manually assign more than 1,000 additional icons originally designed for apps that have no iOS version.
+- Alternative icons are available for over 300 apps. To switch between them using SnowBoard, enter Home Screen edit mode and double-tap the app icon.
+- The Calendar icon shows today’s date. The Clock icon keeps the original static design from Smartisan OS.
 
 ## Lock Screen Styles
 
-- Nut R2, Nut R1, and Classic recreate the subtle breathing animations of the original Lock Screens. An additional [unreleased Lock Screen style](https://mp.weixin.qq.com/s/-JHyOZsE6mjn2mWN0D0kZA) is also available.
-- Choose between Dark and Light in the appearance settings.
-- Smartisan Replay leaves the flashlight and camera buttons in their original positions at the bottom of the Lock Screen. To move them, use another Lock Screen tweak alongside Smartisan Replay.
+- Choose from three Lock Screen styles — Nut R2, Nut R1, and Classic — each recreating the original’s subtle breathing animation. An additional [unreleased Lock Screen style](https://mp.weixin.qq.com/s/-JHyOZsE6mjn2mWN0D0kZA) is also available.
+- Choose between Light and Dark appearances.
+- Smartisan Replay leaves the controls at the bottom of the Lock Screen in their original positions. You can use another Lock Screen tweak to reposition them if needed.
 
-## System App Icons
+## System App Icon Replacements
+
+The table pairs each iOS app icon with its replacement and identifies the source of the Smartisan icon.
 
 <table>
     <thead>
         <tr>
             <th width="120">Apple Icon</th>
             <th width="120">Smartisan Icon</th>
-            <th>App and Icon Source</th>
+            <th>App &amp; Icon Source</th>
         </tr>
     </thead>
     <tbody>
@@ -74,9 +76,11 @@ Smartisan Replay brings Smartisan icons and Lock Screen styles to jailbroken iOS
 
 ### Building
 
-Building requires macOS, Xcode, Theos, GNU Make, ldid, Python 3.9 or later, and uv. The build script (`scripts/build.sh`) specifies and checks toolchain versions and dependencies. Set `THEOS` to the path of your local Theos checkout. Use `DEVELOPER_DIR` to select an installed version of Xcode.
+You’ll need macOS, Xcode, Theos, GNU Make, ldid, Python 3.9 or later, and uv. The build script (`scripts/build.sh`) defines and checks the required toolchain versions and dependencies.
 
-Rootful and Rootless builds use `theos/theos`. RootHide builds use `roothide/theos`. Before building, check out the Theos commit specified in the script for your build. The RootHide command below assumes that the checkout is in `.build/theos-roothide`.
+Use `theos/theos` for Rootful and Rootless builds, or `roothide/theos` for RootHide. Before building, check out the Theos commit specified in the script for your chosen scheme. Set `THEOS` to the path of that checkout. If you have multiple versions of Xcode installed, use `DEVELOPER_DIR` to select one.
+
+Initialize the submodules, then run the command for your scheme. The RootHide example assumes your Theos checkout is in `.build/theos-roothide`.
 
 ```sh
 git submodule update --init --recursive
@@ -90,3 +94,12 @@ git submodule update --init --recursive
 # RootHide
 THEOS="$PWD/.build/theos-roothide" ./scripts/build.sh --scheme roothide --final
 ```
+
+## Other Projects
+
+Smartisan Replay is a series of projects dedicated to recreating and preserving Smartisan’s work.
+
+- [Smartisan Replay ↗](https://github.com/smartisan-re/smartisan-replay) is a web-based recreation of TNT, Smartisan’s desktop operating system. It also serves as a gateway to the rest of the archive. [Try it online ↗](https://www.tntos.com)
+  ![Smartisan Replay in a web browser](./assets/social-preview.jpg)
+
+- [Smartisan Icons ↗](https://github.com/smartisan-re/smartisan-icons) is a comprehensive archive of Smartisan’s original icons and the source of the artwork used in this theme.

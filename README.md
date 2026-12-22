@@ -4,7 +4,7 @@
 
 为越狱的 iOS 设备提供 Smartisan 图标主题和锁屏样式。图标主题需额外安装 [SnowBoard](https://www.sparkdev.me/package/com.spark.snowboard)。
 
-![Smartisan Replay](./.readme/assets/smartisan-replay-for-jailbreak-zh.webp)
+![Smartisan Replay iOS 越狱主题](./.readme/assets/smartisan-replay-for-jailbreak-zh.webp)
 
 ## 图标主题
 
@@ -16,7 +16,7 @@
 
 - 提供坚果 R2、坚果 R1、经典三种锁屏样式，还原了优雅的呼吸动画。另附一种[未公开的锁屏样式](https://mp.weixin.qq.com/s/-JHyOZsE6mjn2mWN0D0kZA)；
 - 可手动选择深色或浅色配色；
-- 本插件不会调整锁屏底部手电筒和相机按钮的位置。如有需要，建议搭配其他锁屏插件调整；
+- 本插件不会移动锁屏底部的控件。如有需要，建议搭配其他锁屏插件调整；
 
 ## 系统图标替换方案
 
@@ -90,3 +90,12 @@ git submodule update --init --recursive
 # RootHide
 THEOS="$PWD/.build/theos-roothide" ./scripts/build.sh --scheme roothide --final
 ```
+
+## 其他项目
+
+Smartisan Replay 包含一系列锤子科技复刻、归档计划。除了本项目，还有：
+
+- [Smartisan Replay ↗](https://github.com/smartisan-re/smartisan-replay)，锤子手机 TNT 操作系统的网页版复刻，也是本系列锤子科技归档计划的入口，或[在线浏览](https://www.tntos.com)
+  ![Smartisan Replay 网页版](./.readme/assets/social-preview.jpg)
+
+- [Smartisan Icons ↗](https://github.com/smartisan-re/smartisan-icons)，锤子图标全收集，也是本项目的上游图标库。

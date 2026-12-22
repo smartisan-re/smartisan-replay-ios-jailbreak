@@ -4,6 +4,7 @@ Version: 0.1.0
 Architecture: iphoneos-arm
 Description: Smartisan lock screen styles and icon themes.
 Maintainer: Chclt
+Homepage: https://github.com/smartisan-re/smartisan-replay-ios-jailbreak
 Section: Tweaks
 Depends: ${ORION}, firmware (>= ${MINIMUM_IOS}), preferenceloader
 Suggests: com.spark.snowboard
