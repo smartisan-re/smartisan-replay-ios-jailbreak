@@ -103,3 +103,11 @@ Smartisan Replay is a series of projects dedicated to recreating and preserving 
   ![Smartisan Replay in a web browser](./assets/social-preview.jpg)
 
 - [Smartisan Icons ↗](https://github.com/smartisan-re/smartisan-icons) is a comprehensive archive of Smartisan’s original icons and the source of the artwork used in this theme.
+
+## License and Copyright
+
+The original code in this project is licensed under the [MIT License](../LICENSE).
+
+Icons, images, fonts, audio, archived web pages, and other resources from Smartisan and other third parties are excluded from the MIT License. Copyright and other rights in these materials remain with their respective owners.
+
+This unofficial project recreates and preserves Smartisan’s work. It is independent of Smartisan and its affiliates.

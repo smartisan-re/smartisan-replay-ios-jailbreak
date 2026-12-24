@@ -99,3 +99,11 @@ Smartisan Replay 包含一系列锤子科技复刻、归档计划。除了本项
   ![Smartisan Replay 网页版](./.readme/assets/social-preview.jpg)
 
 - [Smartisan Icons ↗](https://github.com/smartisan-re/smartisan-icons)，锤子图标全收集，也是本项目的上游图标库。
+
+## 开源协议与版权声明
+
+本项目的原创代码基于 [MIT License](LICENSE) 开源。
+
+项目中使用的锤子科技及其他第三方的图标、图片、字体、音频、网页存档等资源，其版权及其他相关权利归各自权利人所有，不在上述开源协议的授权范围内。
+
+本项目为非官方的复刻与归档项目，与锤子科技及其关联公司无关。
