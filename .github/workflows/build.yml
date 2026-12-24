@@ -8,11 +8,7 @@ permissions:
 jobs:
   build:
     runs-on: macos-15
-    timeout-minutes: 30
-    strategy:
-      fail-fast: false
-      matrix:
-        scheme: [rootful, rootless, roothide]
+    timeout-minutes: 90
     env:
       DEVELOPER_DIR: /Applications/Xcode_16.1.app/Contents/Developer
       THEOS: ${{ github.workspace }}/.build/theos
@@ -22,42 +18,100 @@ jobs:
           submodules: recursive
           persist-credentials: false
 
-      - name: Read pinned toolchain
+      - name: Read pinned toolchains
         id: toolchain
         shell: bash
         run: |
-          echo "theos_repository=$(./scripts/build.sh --scheme '${{ matrix.scheme }}' --theos-repository)" >> "$GITHUB_OUTPUT"
-          echo "theos_commit=$(./scripts/build.sh --scheme '${{ matrix.scheme }}' --theos-commit)" >> "$GITHUB_OUTPUT"
-
-      - name: Checkout Theos
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with:
-          repository: ${{ steps.toolchain.outputs.theos_repository }}
-          ref: ${{ steps.toolchain.outputs.theos_commit }}
-          submodules: recursive
-          path: .build/theos
-          persist-credentials: false
+          for scheme in rootful roothide; do
+            echo "${scheme}_repository=$(./scripts/build.sh --scheme "$scheme" --theos-repository)" >> "$GITHUB_OUTPUT"
+            echo "${scheme}_commit=$(./scripts/build.sh --scheme "$scheme" --theos-commit)" >> "$GITHUB_OUTPUT"
+          done
 
       - name: Install build tools
         run: brew install make ldid python uv
 
-      - name: Cache host build tools
+      - name: Prepare shared resources
+        id: resources
+        run: ./scripts/build.sh --prepare-resources
+
+      - name: Checkout Theos for Rootful and Rootless
+        id: theos
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: ${{ steps.toolchain.outputs.rootful_repository }}
+          ref: ${{ steps.toolchain.outputs.rootful_commit }}
+          submodules: recursive
+          path: .build/theos
+          persist-credentials: false
+
+      - name: Cache build tools for Rootful and Rootless
         uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: |
             .build/theos/vendor/orion/.theos_build
             .build/theos/vendor/swift-support/.theos_build
-          key: host-tools-${{ runner.os }}-${{ runner.arch }}-${{ steps.toolchain.outputs.theos_commit }}-${{ hashFiles('scripts/build.sh') }}
+          key: host-tools-${{ runner.os }}-${{ runner.arch }}-${{ steps.toolchain.outputs.rootful_commit }}-${{ hashFiles('scripts/build.sh') }}
 
-      - name: Build package
-        run: ./scripts/build.sh --scheme "${{ matrix.scheme }}" --final
+      - name: Build Rootful
+        id: rootful
+        if: ${{ !cancelled() && steps.theos.outcome == 'success' }}
+        timeout-minutes: 30
+        run: ./scripts/build.sh --scheme rootful --reuse-resources --final
 
-      - name: Upload build artifacts
+      - name: Upload Rootful
+        if: ${{ !cancelled() && steps.rootful.outcome == 'success' }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: smartisan-replay-${{ matrix.scheme }}-${{ github.sha }}
+          name: smartisan-replay-rootful-${{ github.sha }}
+          path: packages/rootful/
+          if-no-files-found: error
+
+      - name: Build Rootless
+        id: rootless
+        if: ${{ !cancelled() && steps.theos.outcome == 'success' }}
+        timeout-minutes: 30
+        run: ./scripts/build.sh --scheme rootless --reuse-resources --final
+
+      - name: Upload Rootless
+        if: ${{ !cancelled() && steps.rootless.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: smartisan-replay-rootless-${{ github.sha }}
+          path: packages/rootless/
+          if-no-files-found: error
+
+      - name: Checkout Theos for RootHide
+        id: theos_roothide
+        if: ${{ !cancelled() && steps.resources.outcome == 'success' }}
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: ${{ steps.toolchain.outputs.roothide_repository }}
+          ref: ${{ steps.toolchain.outputs.roothide_commit }}
+          submodules: recursive
+          path: .build/theos-roothide
+          persist-credentials: false
+
+      - name: Cache build tools for RootHide
+        if: ${{ !cancelled() && steps.theos_roothide.outcome == 'success' }}
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
           path: |
-            packages/${{ matrix.scheme }}/*.deb
-            packages/${{ matrix.scheme }}/build-info.txt
-            packages/${{ matrix.scheme }}/SHA256SUMS
+            .build/theos-roothide/vendor/orion/.theos_build
+            .build/theos-roothide/vendor/swift-support/.theos_build
+          key: host-tools-roothide-${{ runner.os }}-${{ runner.arch }}-${{ steps.toolchain.outputs.roothide_commit }}-${{ hashFiles('scripts/build.sh') }}
+
+      - name: Build RootHide
+        id: roothide
+        if: ${{ !cancelled() && steps.theos_roothide.outcome == 'success' }}
+        timeout-minutes: 30
+        env:
+          THEOS: ${{ github.workspace }}/.build/theos-roothide
+        run: ./scripts/build.sh --scheme roothide --reuse-resources --final
+
+      - name: Upload RootHide
+        if: ${{ !cancelled() && steps.roothide.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: smartisan-replay-roothide-${{ github.sha }}
+          path: packages/roothide/
           if-no-files-found: error

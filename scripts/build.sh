@@ -15,17 +15,20 @@ THEOS_SDKS_COMMIT=0222fd5413cf4b9af096f37b4621afa2688572f7
 PREFERENCES_SHA256=9daceaff6cf94346594a12f9ef9c2ea23de15475b516f9e33c20871a018c098b
 
 final_package=0
+resource_mode=build
 package_scheme=rootless
 toolchain_info=""
 while [[ $# -gt 0 ]]; do
     case "$1" in
+        --prepare-resources) resource_mode=prepare; shift ;;
+        --reuse-resources) resource_mode=reuse; shift ;;
         --final) final_package=1; shift ;;
         --scheme)
             [[ $# -ge 2 ]] || { printf 'Missing package scheme.\n' >&2; exit 2; }
             package_scheme="$2"; shift 2 ;;
         --theos-commit) toolchain_info=commit; shift ;;
         --theos-repository) toolchain_info=repository; shift ;;
-        *) printf 'Usage: %s [--scheme rootful|rootless|roothide] [--final] [--theos-commit | --theos-repository]\n' "$0" >&2; exit 2 ;;
+        *) printf 'Usage: %s [--prepare-resources | --reuse-resources] [--scheme rootful|rootless|roothide] [--final] [--theos-commit | --theos-repository]\n' "$0" >&2; exit 2 ;;
     esac
 done
 case "$package_scheme" in
@@ -46,6 +49,20 @@ case "$toolchain_info" in
     repository) printf '%s\n' "$THEOS_REPOSITORY"; exit 0 ;;
 esac
 package_dir="$project_dir/packages/$package_scheme"
+
+prepare_resources() {
+    python3 -m venv .build/fonttools
+    .build/fonttools/bin/python -m pip install --disable-pip-version-check "fonttools==$FONTTOOLS_VERSION"
+    .build/fonttools/bin/python scripts/subset-fonts.py
+    rm -rf .build/resources/Images
+    cp -R Resources/Images .build/resources/
+    uv run scripts/build-themes.py
+}
+
+if [[ "$resource_mode" == prepare ]]; then
+    prepare_resources
+    exit 0
+fi
 
 export DEVELOPER_DIR="${DEVELOPER_DIR:-$(xcode-select --print-path)}"
 export PATH="$(dirname "$(xcrun --find swift)"):$PATH"
@@ -128,12 +145,9 @@ make_args=(
 )
 # Keep cleanup and compilation sequential, including when MAKEFLAGS enables jobs.
 gmake clean "${make_args[@]}"
-python3 -m venv .build/fonttools
-.build/fonttools/bin/python -m pip install --disable-pip-version-check "fonttools==$FONTTOOLS_VERSION"
-.build/fonttools/bin/python scripts/subset-fonts.py
-rm -rf .build/resources/Images
-cp -R Resources/Images .build/resources/
-uv run scripts/build-themes.py
+if [[ "$resource_mode" != reuse ]]; then
+    prepare_resources
+fi
 gmake package "${make_args[@]}"
 cmp .build/orion/Package.resolved "$THEOS/vendor/orion/Package.resolved"
 
