@@ -37,6 +37,8 @@
 			<string>PSLinkCell</string>
 			<key>label</key>
 			<string>openSource.title</string>
+			<key>id</key>
+			<string>openSource</string>
 			<key>action</key>
 			<string>openLink:</string>
 			<key>url</key>

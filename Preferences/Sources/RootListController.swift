@@ -2,6 +2,16 @@ import Preferences
 import UIKit
 
 class RootListController: PreferencesListController {
+    override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
+        let cell = super.tableView(tableView, cellForRowAt: indexPath)
+        if specifier(at: indexPath).identifier == "openSource" {
+            let bundle = Bundle(for: RootListController.self)
+            let version = bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as! String
+            cell.detailTextLabel!.text = version
+        }
+        return cell
+    }
+
     @objc private func openTheme(_ specifier: PSSpecifier) {
         let url = SnowBoardPreferencesURL()
         if !FileManager.default.fileExists(atPath: url.path) {
